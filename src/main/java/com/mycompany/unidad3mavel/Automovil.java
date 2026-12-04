@@ -14,20 +14,20 @@ public class Automovil extends Vehiculo{
     private String TipoCombustible;
 
     public Automovil(String Serie, String Marca,
-                     String Modelo, int Ano, float Precio,
+                     String Modelo, int Año, float Precio,
                      int NumPuertas, String TipoCombustible) {
 
-        super(Serie, Marca, Modelo, Ano, Precio);
+        super(Serie, Marca, Modelo, Año, Precio);
 
         this.NumPuertas = NumPuertas;
         this.TipoCombustible = TipoCombustible;
     }
 
     @Override
-    public float PagarImpuestosAnual(int AnoActual) {
+    public float PagarImpuestosAnual(int AñoActual) {
 
         float PagoBase = Precio * Tasa_Base;
-        int antiguedad = getAntiguedad(AnoActual);
+        int antiguedad = getAntiguedad(AñoActual);
 
         if (antiguedad < 3) {
             return PagoBase * 0.10f;
